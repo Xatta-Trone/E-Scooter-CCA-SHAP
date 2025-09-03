@@ -1,0 +1,5 @@
+rsconnect/
+.RDataTmp
+.Rhistory
+data.csv
+.env

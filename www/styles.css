@@ -1,0 +1,65 @@
+#closeStreetView {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 2px 5px;
+  z-index: 1050;
+}
+
+#dismissHint {
+  position: absolute;
+  top: -7px;
+  right: -5px;
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+#infoBox {
+  position: absolute;
+  bottom: 150px;
+  right: 20px;
+  width: 500px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  z-index: 1000;
+  cursor: move;
+
+  /* Hidden by default */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+  /* Smooth transitions */
+}
+
+/* When the box is visible */
+#infoBox.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* When the box is hidden */
+#infoBox.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+#infoBox .close-btn {
+  float: right;
+  cursor: pointer;
+  color: #f00;
+  font-weight: bold;
+  /* background: #fefefe; */
+  padding: 5px 14px;
+  border-radius: 2px;
+  /* position: absolute; */
+  /* right: 0; */
+}
